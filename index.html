@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radio Mixer Antofagasta - La Perla Pal Mundo</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#101010;
+    color:white;
+}
+
+header{
+    background:linear-gradient(90deg,#ff9800,#ffd700);
+    color:#111;
+    padding:30px;
+    text-align:center;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header h2{
+    margin-top:10px;
+}
+
+nav{
+    background:#1c1c1c;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+section{
+    padding:50px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+h2{
+    color:#ff9800;
+    margin-bottom:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#202020;
+    border-radius:10px;
+    padding:20px;
+}
+
+button{
+    background:#ff9800;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:6px;
+}
+
+footer{
+    background:#1a1a1a;
+    padding:20px;
+    text-align:center;
+}
+
+.social a{
+    color:#ff9800;
+    margin:10px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+audio{
+    width:100%;
+    max-width:700px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎧 Radio Mixer Antofagasta</h1>
+
+<h2>La Perla Pal Mundo</h2>
+
+<p>
+Conducción:
+<b>Coke Remixer</b>
+<br>
+Informaciones:
+<b>Vane Mena</b>
+</p>
+
+</header>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+
+<a href="#envivo">En Vivo</a>
+
+<a href="#programacion">Programación</a>
+
+<a href="#noticias">Noticias</a>
+
+<a href="#ofertas">Ofertas Laborales</a>
+
+<a href="#artistas">Artistas</a>
+
+<a href="#galeria">Galería</a>
+
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+<section id="inicio">
+
+<h2>Bienvenidos</h2>
+
+<p>
+
+Radio Mixer Antofagasta nace el año 2010 apoyando a los artistas regionales y nacionales, siendo una de las primeras radios online de Antofagasta.
+
+</p>
+
+</section>
+
+<section id="envivo">
+
+<h2>📻 Escucha Radio Mixer En Vivo</h2>
+
+<audio id="stream" controls preload="none">
+
+<source src="https://sonic.portalfoxmix.club/8132/stream" type="audio/mpeg">
+
+Tu navegador no soporta audio HTML5.
+
+</audio>
+
+</section>
+
+<section id="programacion">
+
+<h2>Programación</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>🎵 Música 24 Horas</h3>
+
+<p>Los mejores éxitos nacionales e internacionales.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🎙 Entrevistas</h3>
+
+<p>Con artistas y personajes destacados.</p>
+
+</div>
+
+<div class="card">
+
+<h3>📰 Informaciones</h3>
+
+<p>Noticias de Antofagasta y Chile.</p>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Artistas Regionales</h3>
+
+<p>Apoyando el talento del norte de Chile.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="noticias">
+
+<h2>Noticias</h2>
+
+<p>
+
+Publica aquí noticias locales, nacionales y del espectáculo.
+
+</p>
+
+</section>
+
+<section id="ofertas">
+
+<h2>Ofertas Laborales</h2>
+
+<p>
+
+Comparte oportunidades de trabajo para toda la comunidad.
+
+</p>
+
+</section>
+
+<section id="artistas">
+
+<h2>Artistas Destacados</h2>
+
+<div class="grid">
+
+<div class="card">
+
+Artista 1
+
+</div>
+
+<div class="card">
+
+Artista 2
+
+</div>
+
+<div class="card">
+
+Artista 3
+
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Galería</h2>
+
+<p>
+
+Aquí podrás agregar fotografías y videos.
+
+</p>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre">
+
+<input type="email" placeholder="Correo">
+
+<textarea rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+<button>
+
+Enviar Mensaje
+
+</button>
+
+</form>
+
+</section>
+
+<section>
+
+<h2>Redes Sociales</h2>
+
+<div class="social">
+
+<a href="#">Facebook</a>
+
+<a href="#">Instagram</a>
+
+<a href="#">TikTok</a>
+
+<a href="#">YouTube</a>
+
+<a href="#">WhatsApp</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Radio Mixer Antofagasta</h3>
+
+<p>
+
+La Perla Pal Mundo
+
+</p>
+
+<p>
+
+© 2026 Todos los derechos reservados.
+
+</p>
+
+</footer>
+
+</body>
+</html>
